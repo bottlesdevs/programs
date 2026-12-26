@@ -35,6 +35,7 @@ Runners:
 - soda-11.0-39-experimental
 - soda-11.0-40-experimental
 - soda-11.0-41-experimental
+- soda-11.0-42-experimental
 
 Dependencies:
 - andale32
